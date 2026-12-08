@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BLL.Ex1\BLL.Ex1.csproj" Id="2572aec9-7794-42b8-ac7e-ab8e8e00d5ec" />
+  <Project Path="DAL.Ex1\DAL.Ex1.csproj" Id="9affef41-5b4d-4d03-857e-6ac14dee0c29" />
+  <Project Path="EntityLayer.Ex1\EntityLayer.Ex1.csproj" Id="bc9776fd-4d97-44e5-92e3-9f2459406374" />
+  <Project Path="WebApp.Ex1\WebApp.Ex1.csproj" Id="4f2d2974-e4af-4fc9-b71d-7587a2b980d1" />
+</Solution>
