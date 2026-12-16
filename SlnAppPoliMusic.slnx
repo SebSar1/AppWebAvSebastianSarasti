@@ -15,4 +15,10 @@
     </Project>
     <Project Path="WebServicePoliMusicV4/WebServicePoliMusicV4.csproj" Id="3e2fee15-c67b-4ebc-8399-45a164aaa653" />
   </Folder>
+  <Folder Name="/MicroserviceSongV5/">
+    <Project Path="MicroserviceSongV5/MicroserviceSongV5.csproj" Id="fb9b82e8-dc86-4f66-9f88-395e551df8ee" />
+  </Folder>
+  <Folder Name="/MicroserviceSongControllerV5/">
+    <Project Path="MicroserviceSongControllerV5/MicroserviceSongControllerV5.csproj" Id="2d82f9b9-98d7-4b79-a67b-0dfc2ffb04e1" />
+  </Folder>
 </Solution>
